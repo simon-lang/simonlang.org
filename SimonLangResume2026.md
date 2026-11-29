@@ -1,39 +1,20 @@
 # Simon Lang
 
-*Software Engineer*
+*Full Stack Engineer · Frontend Architecture*
 
 0438 767 073  
 <me@simonlang.org>  
 [www.simonlang.org](https://www.simonlang.org/)
 
-I'm an Aussie web developer living in Brisbane. I have a Software Engineering degree, but more importantly, *20 years of industry experience.* I specialise in modern Typescript & NodeJS development, but also have experience with a wide range of web technologies, and always love to learn new ones.
+I'm a Brisbane-based software engineer with 20 years of experience. My strongest work is on products where the interface is part of the hard problem. At The Lens, that means helping researchers explore the links between patents and scholarly work. At iCare, it meant helping clinicians make sense of a retinal screening result.
 
-I have developed applications across a range of industries including e-commerce, online gaming, logistics and supply chain, education, finance, and more recently scholarly publishing and patents.
+I specialise in frontend architecture and work across the stack. I like taking a feature from the first conversation with a user through the API and data model to the details of how it feels to use.
 
-While my experience spans the full stack of web technologies, my passion is for frontend development and creating beautiful, engaging user experiences. When not programming, I'm most likely running around after my twin daughters or working in the garden.
+## Technologies
 
-## General Skills
-
-- Extensive experience developing Web Applications at scale
-- Solid foundation in software development theory
-- Ability to use a debugger to track down the source of an issue
-- An appreciation for factors affecting performance and security of an application
-- Ability to effectively use version control to document and navigate a codebase
-- Ability to work with minimal direction and read and understand existing codebases
-- Meticulous attention to detail and documentation. Markdown for life
-- Experience crafting interactive data visualisations for exploratory data analysis
-- Experience with unit testing and Test Driven Development
-- Experience with package management, build processes and continuous integration
-- Experience working part of a purely remote team via Slack, Zoom and Github
-- Friendly, easy going personality
-
-## Specific Technologies
-
-- Javascript, Typescript, NodeJS
-- React, Vue, Angular
-- D3, Vega
-- Vim, VSCode, Intellij, Figma
-- SQL, ElasticSearch, GraphQL
+- **Frontend** — TypeScript, React, Redux, D3, Vega, HTML and CSS
+- **Backend and data** — Node.js, Java, Kotlin, Spring, Ruby on Rails, SQL and Elasticsearch
+- **Development and delivery** — Storybook, automated testing, Git, CI and AWS
 
 ## Experience
 
@@ -41,25 +22,19 @@ While my experience spans the full stack of web technologies, my passion is for 
 
 Front End Developer (2024 – Present)
 
-I returned to Lens.org to continue working on their mission to map the world's scholarly and patent data.
+I returned to The Lens to lead frontend architecture for its patent and scholarly research tools. My work spans the React application and the services behind it, from how researchers search and organise records to how they analyse their findings and share them in reports. I use AI tools daily in my development work and am introducing experimental features that use retrieval-augmented generation (RAG) to help researchers explore the patent and scholarly literature.
 
-Technologies: TypeScript, React, D3, Elasticsearch, REST
+Technologies: TypeScript, React, D3, Java, Elasticsearch, REST
 
 ### iCare
 
 Full Stack Engineer (2022 – 2024)
 
-Instant detection of early signs of diabetic retinopathy using artificial intelligence
+At iCare (formerly Oculo), I had primary responsibility for frontend architecture and helped take an AI screening application for diabetic retinopathy from concept to launch in the EU. I worked on the software that connected the application to iCare’s imaging devices so clinicians could review retinal images alongside screening results. Working in a regulated clinical environment meant designing for patient privacy and the secure handling of identifiable health data.
 
-Technologies: Typescript, React, Kotlin, Spring, AWS
+I built the internationalisation tooling the team relied on to manage translations and launch the screening app in multiple EU countries. I also contributed to a new clinical data management product that received FDA clearance.
 
-### Triggerfish
-
-Front End Developer (2021)
-
-During a short term contract with Brisbane agency Triggerfish I helped complete a website for a high end Sydney real estate agency. The team is very impressive and has put together a beautiful and performant website.
-
-Technologies: Javascript, Vue.js, Sitecore, GraphQL
+Technologies: TypeScript, React, Kotlin, Spring, Ruby on Rails, AWS
 
 ### Lens.org
 
