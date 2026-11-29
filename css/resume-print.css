@@ -1,0 +1,52 @@
+@page {
+  size: A4;
+  margin: 24mm 25.4mm 18mm;
+}
+
+body {
+  margin: 0;
+  font: 11pt/1.37 Roboto, "Liberation Sans", Arial, sans-serif;
+  color: #111;
+}
+
+h1, h2, h3, p, ul { margin: 0; }
+p + p { margin-top: 1em; }
+a { color: #1154cc; }
+
+h1 {
+  padding-left: 4pt;
+  font-size: 26pt;
+  font-weight: normal;
+}
+
+h1 + p {
+  padding: 4pt 4pt 16pt;
+  border-bottom: 0.7pt solid #777;
+}
+
+/* Contact details sit beside the name and job title. */
+h1 + p + p {
+  position: absolute;
+  top: 3pt;
+  right: 12pt;
+  margin: 0;
+}
+
+h2 {
+  margin: 23pt 0 15pt;
+  color: #424242;
+  font-size: 14pt;
+  font-weight: normal;
+}
+
+#general-skills h2 {
+  padding-top: 15pt;
+  border-top: 0.7pt solid #777;
+}
+
+ul { padding-left: 35pt; }
+#experience { break-before: page; }
+#experience > h2 { margin-top: 0; }
+.level3, #education { break-inside: avoid; }
+.level3 { padding-bottom: 19pt; }
+h3 { font-size: 11pt; }

@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Rebuild the PDF from Markdown with Pandoc and Chromium.
+set -euo pipefail
+cd "$(dirname "$0")"
+build=$(mktemp -d)
+trap 'rm -rf "$build"' EXIT
+
+pandoc SimonLangResume2026.md --from=markdown-smart --standalone --section-divs \
+  --metadata pagetitle="Simon Lang Resume 2026" \
+  --css="$PWD/css/resume-print.css" --output="$build/resume.html"
+chromium --headless --disable-gpu --user-data-dir="$build/profile" \
+  --no-pdf-header-footer --print-to-pdf="$build/resume.pdf" "file://$build/resume.html"
+test -s "$build/resume.pdf"
+cp "$build/resume.pdf" SimonLangResume2026.pdf
