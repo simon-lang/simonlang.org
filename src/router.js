@@ -44,6 +44,7 @@ addRoute('/', 'home', defaultController)
 addRoute('/home', 'home', defaultController)
 addRoute('/employment', 'employment', defaultController)
 addRoute('/portfolio', 'portfolio', defaultController)
+addRoute('/services', 'services', defaultController)
 addRoute('/skills', 'skills', defaultController)
 addRoute('/about', 'about', defaultController)
 

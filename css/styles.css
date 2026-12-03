@@ -625,3 +625,18 @@ img.img-loading {
 .skill--maps,
 .skill--concept               { color: #b8b8b8; }
 
+
+.tabs__year {
+  margin-left: .2em;
+  opacity: .7;
+  font-size: .65em;
+  vertical-align: super;
+}
+
+#services h2 {
+  margin: 1.6em 0 .35em;
+}
+
+@media (max-width: 767px) {
+  .tabs__item { padding: 1em .25em; font-size: clamp(14px, 3.6vw, 18px); }
+}
