@@ -1,20 +1,42 @@
 # Simon Lang
 
-*Full Stack Engineer · Frontend Architecture*
+*Software Engineer*
 
 0438 767 073  
 <me@simonlang.org>  
 [www.simonlang.org](https://www.simonlang.org/)
 
-I'm a Brisbane-based software engineer with 20 years of experience. My strongest work is on products where the interface is part of the hard problem. At The Lens, that means helping researchers explore the links between patents and scholarly work. At iCare, it meant helping clinicians make sense of a retinal screening result.
+I'm a full-stack software engineer living in Brisbane. I have a Software Engineering degree, but more importantly, *20 years of industry experience.* I specialise in modern TypeScript & Node.js development, but also have experience with a wide range of web technologies, and always love to learn new ones.
 
-I specialise in frontend architecture and work across the stack. I like taking a feature from the first conversation with a user through the API and data model to the details of how it feels to use.
+Across agencies and in-house teams, I’ve built software for e-commerce, online poker, education, medical AI, scholarly publishing and patent search.
 
-## Technologies
+While my experience spans the full stack of web technologies, my passion is for frontend development and creating beautiful, engaging user experiences. When not programming, I'm most likely running around after my twin daughters or working in the garden.
 
-- **Frontend** — TypeScript, React, Redux, D3, Vega, HTML and CSS
-- **Backend and data** — Node.js, Java, Kotlin, Spring, Ruby on Rails, SQL and Elasticsearch
-- **Development and delivery** — Storybook, automated testing, Git, CI and AWS
+## General Skills
+
+- Extensive experience developing Web Applications at scale
+- Solid foundation in software development theory
+- Ability to use a debugger to track down the source of an issue
+- An appreciation for factors affecting performance and security of an application
+- Ability to effectively use version control to document and navigate a codebase
+- Use AI to prototype alternatives and test design assumptions.
+- Check AI-generated changes against the tests and the behaviour users rely on.
+- Ability to work with minimal direction and read and understand existing codebases
+- Meticulous attention to detail and documentation. Markdown for life
+- Experience crafting interactive data visualisations for exploratory data analysis
+- Experience with unit testing and Test Driven Development
+- Experience with package management, build processes and continuous integration
+- Experience working part of a purely remote team via Slack, Zoom and Github
+- Friendly, easy going personality
+
+## Specific Technologies
+
+- TypeScript, React, Node.js, Python
+- Data visualisation with D3 and Vega
+- SQL, Elasticsearch, Redis
+- Java, Kotlin, Spring, AWS
+- Linux, Neovim, tmux, Bash, Git
+- Agentic engineering with LLMs and custom CLIs
 
 ## Experience
 
@@ -42,7 +64,7 @@ Front End Developer (2016 – 2022)
 
 The Lens provides free patent and scholarly search with detailed filtering, collection management and analysis tools. In my role as the sole frontend developer I was responsible for the entire frontend and worked closely with all levels of the organisation and end users to define and validate requirements.
 
-Technologies: Javascript, Typescript, AngularJS, React, Redux, D3, Java, ElasticSearch
+Technologies: Javascript, Typescript, AngularJS, React, D3, Java, ElasticSearch
 
 ### Codeworx
 
@@ -89,3 +111,7 @@ Technologies: Java, PHP, MySQL
 **Bachelor of Engineering (Software)**  
 University of Queensland  
 2003 - 2009
+
+## What I’m looking for
+
+I’m looking for a hands-on role where I can guide frontend architecture and keep building across the stack. If that sounds like someone your team needs, I’d love to hear what you’re working on. <me@simonlang.org>

@@ -1,6 +1,6 @@
 @page {
   size: A4;
-  margin: 24mm 25.4mm 18mm;
+  margin: 28mm 25.4mm 18mm;
 }
 
 body {
@@ -10,7 +10,7 @@ body {
 }
 
 h1, h2, h3, p, ul { margin: 0; }
-p + p { margin-top: 1em; }
+p + p { margin-top: 1.37em; }
 a { color: #1154cc; }
 
 h1 {
@@ -39,7 +39,7 @@ h2 {
   font-weight: normal;
 }
 
-#technologies h2 {
+#general-skills h2 {
   padding-top: 15pt;
   border-top: 0.7pt solid #777;
 }
@@ -47,5 +47,11 @@ h2 {
 ul { padding-left: 35pt; }
 h2 { break-after: avoid; }
 .level3, #education { break-inside: avoid; }
-.level3 { padding-bottom: 19pt; }
+#experience { break-before: page; }
+#experience > h2 { margin-top: 0; }
+.level3 { padding-bottom: 16pt; }
+.level3:not(:last-child) {
+  border-bottom: 0.7pt solid #777;
+  margin-bottom: 14pt;
+}
 h3 { font-size: 11pt; }
