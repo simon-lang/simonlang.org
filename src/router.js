@@ -1,54 +1,22 @@
-const template = id => id // TODO
-
-var routes = {}
-
-function addRoute(path, templateId, controller) {
-    routes[path] = { templateId: templateId, controller: controller }
-}
-
-var el = null
-
 function router() {
-    el = el || document.getElementById('view')
-    var url = location.hash.slice(1) || '/'
-    var route = routes[url]
-    // console.log(url, el, url, route)
-    if (el && route && route.controller) {
-        // el.innerHTML = template(route.templateId, new route.controller())
-        // temporary solution instead of real templating
-        el.querySelectorAll('section').forEach(view => {
-            view.classList.add('hidden')
-            view.classList.remove('section-enter')
-        })
-        const active = el.querySelector('#' + route.templateId)
-        active.classList.remove('hidden')
-        void active.offsetWidth
-        active.classList.add('section-enter')
-        // const c = new route.controller
-        // document.title = c.title || 'scratch'
-        const navUrl = url === '/' ? '/home' : url
-        document.querySelectorAll('nav a').forEach(el => {
-            const active = el.getAttribute('href') === `#${navUrl}`
-            el.classList.toggle('tabs__item--selected', active)
-        })
+    const sections = document.querySelectorAll('#view section')
+    const route = location.hash.slice(1) || '/'
+    const active = Array.from(sections).find(section =>
+        route === '/' ? section.id === 'home' : route === '/' + section.id
+    )
+    if (!active) return
+
+    for (const section of sections) {
+        section.classList.toggle('hidden', section !== active)
+        section.classList.remove('section-enter')
+    }
+    void active.offsetWidth
+    active.classList.add('section-enter')
+
+    for (const tab of document.querySelectorAll('nav a')) {
+        tab.classList.toggle('tabs__item--selected', tab.hash === '#/' + active.id)
     }
 }
 
-// export default addRoute
-
-const defaultController = () => {
-    // ...
-}
-
-addRoute('/', 'home', defaultController)
-addRoute('/home', 'home', defaultController)
-addRoute('/employment', 'employment', defaultController)
-addRoute('/portfolio', 'portfolio', defaultController)
-addRoute('/services', 'services', defaultController)
-addRoute('/skills', 'skills', defaultController)
-addRoute('/about', 'about', defaultController)
-
 window.addEventListener('hashchange', router)
-window.addEventListener('load', () => {
-    router()
-})
+router()
