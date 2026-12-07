@@ -1,12 +1,12 @@
 # Simon Lang
 
-*Software Engineer*
+*Lead Software Engineer*
 
 0438 767 073  
 <me@simonlang.org>  
 [www.simonlang.org](https://www.simonlang.org/)
 
-I'm a full-stack software engineer living in Brisbane. I have a Software Engineering degree, but more importantly, *20 years of industry experience.* I specialise in modern TypeScript & Node.js development, but also have experience with a wide range of web technologies, and always love to learn new ones.
+I'm a full-stack software engineer living in Brisbane. I have a Software Engineering degree, but more importantly, *20 years of industry experience.* I specialise in modern TypeScript & Node.js development and lead frontend engineering at The Lens.
 
 Across agencies and in-house teams, I’ve built software for e-commerce, online poker, education, medical AI, scholarly publishing and patent search.
 
@@ -15,10 +15,8 @@ While my experience spans the full stack of web technologies, my passion is for 
 ## General Skills
 
 - Extensive experience developing Web Applications at scale
-- Solid foundation in software development theory
-- Ability to use a debugger to track down the source of an issue
+- Frontend architecture and technical direction
 - An appreciation for factors affecting performance and security of an application
-- Ability to effectively use version control to document and navigate a codebase
 - Use AI to prototype alternatives and test design assumptions.
 - Check AI-generated changes against the tests and the behaviour users rely on.
 - Ability to work with minimal direction and read and understand existing codebases
@@ -42,9 +40,9 @@ While my experience spans the full stack of web technologies, my passion is for 
 
 ### Lens.org
 
-Lead Software Engineer (2024 – Present)
+Lead Front End Developer (2024 – Present)
 
-I returned to The Lens to lead frontend architecture for its patent and scholarly research tools. My work spans the React application and the services behind it, from how researchers search and organise records to how they analyse their findings and share them in reports. I use AI tools daily in my development work. At The Lens, I’ve shipped several features that use retrieval-augmented generation (RAG) to help people find evidence for their decisions in patents and scholarly literature.
+I returned to The Lens to lead frontend architecture for its patent and scholarly research tools. I led the rewrite of the entire frontend and shipped it to production. Across the React application and the services behind it, I’ve taken a dozen new features from the initial idea through launch and ongoing support. Several use retrieval-augmented generation (RAG) to find evidence in patents and scholarly literature and are now being tested in production.
 
 Technologies: TypeScript, React, D3, Java, Elasticsearch, REST
 
