@@ -42,9 +42,9 @@ While my experience spans the full stack of web technologies, my passion is for 
 
 ### Lens.org
 
-Front End Developer (2024 – Present)
+Lead Software Engineer (2024 – Present)
 
-I returned to The Lens to lead frontend architecture for its patent and scholarly research tools. My work spans the React application and the services behind it, from how researchers search and organise records to how they analyse their findings and share them in reports. I use AI tools daily in my development work and am introducing experimental features that use retrieval-augmented generation (RAG) to help researchers explore the patent and scholarly literature.
+I returned to The Lens to lead frontend architecture for its patent and scholarly research tools. My work spans the React application and the services behind it, from how researchers search and organise records to how they analyse their findings and share them in reports. I use AI tools daily in my development work and am introducing experimental features that use retrieval-augmented generation (RAG) to help people find evidence in patents and scholarly literature to inform their decisions.
 
 Technologies: TypeScript, React, D3, Java, Elasticsearch, REST
 
@@ -52,9 +52,9 @@ Technologies: TypeScript, React, D3, Java, Elasticsearch, REST
 
 Full Stack Engineer (2022 – 2024)
 
-At iCare (formerly Oculo), I had primary responsibility for frontend architecture and helped take an AI screening application for diabetic retinopathy from concept to launch in the EU. I worked on the software that connected the application to iCare’s imaging devices so clinicians could review retinal images alongside screening results. Working in a regulated clinical environment meant designing for patient privacy and the secure handling of identifiable health data.
+At iCare (formerly OCULO), I had primary responsibility for frontend architecture and helped take an AI screening application for diabetic retinopathy from concept to launch in the EU. I worked on the software that connected the application to iCare’s imaging devices so clinicians could review retinal images alongside screening results. Working in a regulated clinical environment meant designing for patient privacy and the secure handling of identifiable health data.
 
-I built the internationalisation tooling the team relied on to manage translations and launch the screening app in multiple EU countries. I also contributed to a new clinical data management product that received FDA clearance.
+I built the internationalisation tooling the team relied on to manage translations and launch the screening app in multiple EU countries. On a separate clinical data management product, I played a key engineering role in securing FDA clearance.
 
 Technologies: TypeScript, React, Kotlin, Spring, Ruby on Rails, AWS
 
