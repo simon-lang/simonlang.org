@@ -44,7 +44,7 @@ While my experience spans the full stack of web technologies, my passion is for 
 
 Lead Software Engineer (2024 – Present)
 
-I returned to The Lens to lead frontend architecture for its patent and scholarly research tools. My work spans the React application and the services behind it, from how researchers search and organise records to how they analyse their findings and share them in reports. I use AI tools daily in my development work and am introducing experimental features that use retrieval-augmented generation (RAG) to help people find evidence in patents and scholarly literature to inform their decisions.
+I returned to The Lens to lead frontend architecture for its patent and scholarly research tools. My work spans the React application and the services behind it, from how researchers search and organise records to how they analyse their findings and share them in reports. I use AI tools daily in my development work. At The Lens, I’ve shipped several features that use retrieval-augmented generation (RAG) to help people find evidence for their decisions in patents and scholarly literature.
 
 Technologies: TypeScript, React, D3, Java, Elasticsearch, REST
 
@@ -112,6 +112,6 @@ Technologies: Java, PHP, MySQL
 University of Queensland  
 2003 - 2009
 
-## What I’m looking for
+## Consulting in 2027
 
-I’m looking for a hands-on role where I can guide frontend architecture and keep building across the stack. If that sounds like someone your team needs, I’d love to hear what you’re working on. <me@simonlang.org>
+Alongside my work at The Lens, I’m open to short consulting engagements. I can help your team make a frontend architecture decision, carry it through to production, or build a prototype your users can try. Send me a few lines about what you need and when. <me@simonlang.org>
