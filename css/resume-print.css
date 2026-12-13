@@ -1,6 +1,6 @@
 @page {
   size: A4;
-  margin: 28mm 25.4mm 18mm;
+  margin: 20mm 23mm;
 }
 
 body {
@@ -10,7 +10,7 @@ body {
 }
 
 h1, h2, h3, p, ul { margin: 0; }
-p + p { margin-top: 1.37em; }
+p + p { margin-top: 0.85em; }
 a { color: #1154cc; }
 
 h1 {
@@ -33,25 +33,26 @@ h1 + p + p {
 }
 
 h2 {
-  margin: 23pt 0 15pt;
+  margin: 18pt 0 10pt;
   color: #424242;
   font-size: 14pt;
   font-weight: normal;
 }
 
-#general-skills h2 {
-  padding-top: 15pt;
-  border-top: 0.7pt solid #777;
-}
+#general-skills { break-before: page; }
+#general-skills h2 { margin-top: 0; }
 
 ul { padding-left: 35pt; }
 h2 { break-after: avoid; }
 .level3, #education { break-inside: avoid; }
-#experience { break-before: page; }
-#experience > h2 { margin-top: 0; }
-.level3 { padding-bottom: 16pt; }
 .level3:not(:last-child) {
   border-bottom: 0.7pt solid #777;
-  margin-bottom: 14pt;
+  padding-bottom: 11pt;
+  margin-bottom: 11pt;
 }
 h3 { font-size: 11pt; }
+
+#experience > .level3:first-of-type > p:last-child {
+  font-size: 10pt;
+  letter-spacing: -0.15pt;
+}

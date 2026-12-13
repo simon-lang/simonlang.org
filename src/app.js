@@ -1,4 +1,4 @@
-window.addEventListener('load', (event) => {
+window.addEventListener('DOMContentLoaded', () => {
 
     const collapseItem = (container) => {
         const el = container.querySelector('.read-more-content')
@@ -54,13 +54,24 @@ window.addEventListener('load', (event) => {
     //     })
     // }
 
-document.querySelectorAll('.read-more-items > *').forEach(el => {
+    document.querySelectorAll('.read-more-items > *').forEach(el => {
         el.addEventListener('click', function (e) {
             // Clicks inside the expanded content shouldn't toggle (and links there should work normally).
             if (e.target.closest('.read-more-content')) return
-            // The .read-more anchor has href="#" — suppress navigation.
             if (e.target.closest('.read-more')) e.preventDefault()
             toggleReadMore(el)
         })
     })
+
+    const openLinkedProject = () => {
+        const [, section, id] = location.hash.split('/')
+        if (section !== 'portfolio' || !id) return
+        const project = document.getElementById(id)
+        if (!project?.matches('#portfolio .read-more-items > li')) return
+        if (project.querySelector('.read-more-content.hidden')) toggleReadMore(project)
+        project.querySelector('.read-more').focus({ preventScroll: true })
+        project.scrollIntoView({ block: 'start' })
+    }
+    window.addEventListener('hashchange', openLinkedProject)
+    openLinkedProject()
 })

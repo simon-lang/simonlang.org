@@ -1,8 +1,8 @@
 function router() {
     const sections = document.querySelectorAll('#view section')
-    const route = location.hash.slice(1) || '/'
+    const route = location.hash.split('/')[1] || 'home'
     const active = Array.from(sections).find(section =>
-        route === '/' ? section.id === 'home' : route === '/' + section.id
+        section.id === route
     )
     if (!active) return
 
@@ -16,6 +16,7 @@ function router() {
     for (const tab of document.querySelectorAll('nav a')) {
         tab.classList.toggle('tabs__item--selected', tab.hash === '#/' + active.id)
     }
+    window.scrollTo(0, 0)
 }
 
 window.addEventListener('hashchange', router)

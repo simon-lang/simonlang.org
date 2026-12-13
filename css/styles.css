@@ -51,6 +51,11 @@ h1 {
   font-size: 1.75em;
 }
 
+#home h1 {
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
 h2 {
   font-size: 1.125em;
 }
@@ -205,27 +210,27 @@ ul {
 
 .loaded .header {
   opacity: 0;
-  animation: loadHeader 375ms 375ms ease forwards;
+  animation: loadHeader 375ms 150ms ease forwards;
 }
 
 .loaded .simon {
   opacity: 0;
-  animation: loadSimon 300ms 600ms ease forwards;
+  animation: loadSimon 300ms 300ms ease forwards;
 }
 
 .loaded .tabs {
   opacity: 0;
-  animation: loadTabs 375ms 800ms ease forwards;
+  animation: loadTabs 375ms 400ms ease forwards;
 }
 
 .loaded .view {
   opacity: 0;
-  animation: loadView 375ms 1200ms ease forwards;
+  animation: loadView 375ms 600ms ease forwards;
 }
 
 .loaded .header__contact {
   opacity: 0;
-  animation: loadContact 375ms 1500ms ease forwards;
+  animation: loadContact 375ms 750ms ease forwards;
 }
 
 @keyframes sectionEnter {
@@ -247,7 +252,17 @@ ul {
   animation: sectionEnter 450ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-@media(min-width: 768px) {
+@media (prefers-reduced-motion: reduce) {
+  .loaded .header, .loaded .simon, .loaded .tabs, .loaded .view, .loaded .header__contact {
+    animation: none;
+    opacity: 1;
+  }
+  .section-enter, .loaded img.img-loading {
+    animation: none;
+  }
+}
+
+@media(min-width: 960px) {
 
   .hide-desktop {
     display: none !important;
@@ -306,7 +321,7 @@ ul {
 }
 
 /* Desktop variant of loadHeader — slides in from the left */
-@media(min-width: 768px) {
+@media(min-width: 960px) {
   @keyframes loadHeader {
     0% {
       opacity: 0;
@@ -393,6 +408,22 @@ a:hover {
     border-radius: 4px;
     margin: 0;
 }
+.screenshot {
+    display: block;
+    cursor: zoom-in;
+}
+.read-more-content .center > .screenshot > img,
+.read-more-content > .screenshot > img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+@media (max-width: 600px), (min-width: 960px) and (max-width: 1100px) {
+    .read-more-content .center > .screenshot {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+}
 /* hacks */
 ul.unstyled {
     margin-left: 0;
@@ -419,6 +450,8 @@ section {
 }
 
 .read-more-items > li {
+  display: flow-root;
+  scroll-margin-top: 2em;
   cursor: pointer;
   padding: 0.4em;
   margin: 0;
@@ -427,6 +460,7 @@ section {
   background: rgba(255, 255, 255, 0.045);
 }
 .read-more-items .read-more-content {
+  clear: both;
   cursor: default;
 }
 
@@ -443,7 +477,7 @@ section {
     background: #faab3f;
     box-shadow: 0 0 12px rgba(250, 171, 63, 0.35);
 }
-@media (min-width: 768px) {
+@media (min-width: 960px) {
     .tabs__item--selected::before {
         left: 0; top: 0; bottom: 0; right: auto;
         width: 3px;
@@ -491,11 +525,17 @@ section {
 /* Each entry */
 .timeline__entry {
     position: relative;
+}
+.timeline__entry summary {
+    list-style: none;
     cursor: pointer;
-    padding: 0.4em 0.4em 0.4em 0;
+    padding: 0.4em 1.6em 0.4em 0;
     min-height: 4rem;
 }
-.timeline__entry:hover {
+.timeline__entry summary::-webkit-details-marker {
+    display: none;
+}
+.timeline__entry summary:hover {
     background: rgba(255, 255, 255, 0.045);
 }
 /* Dot node on the line */
@@ -510,9 +550,19 @@ section {
     background: #faab3f;
     box-shadow: 0 0 6px rgba(250, 171, 63, 0.5);
 }
-/* Hide "more info..." link in timeline */
-.timeline__entry > .read-more {
-    display: none;
+.timeline__entry summary::after {
+    content: "";
+    position: absolute;
+    right: 0.5em;
+    top: 1em;
+    width: 0.45em;
+    height: 0.45em;
+    border: solid #f8b65d;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+.timeline__entry[open] summary::after {
+    transform: rotate(225deg);
 }
 /* Year label */
 .timeline__year {
@@ -534,9 +584,9 @@ section {
 }
 .pull-right {
     float: right;
+    margin-left: 0.5em;
 }
-.read-more-items > li:hover .read-more,
-.timeline__entry:hover .read-more {
+.read-more-items > li:hover .read-more {
     opacity: 1;
     color: #ffc673;
 }
@@ -637,6 +687,8 @@ img.img-loading {
   margin: 1.6em 0 .35em;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 959px) {
   .tabs__item { padding: 1em .25em; font-size: clamp(14px, 3.6vw, 18px); }
+  #home h1 { font-size: clamp(1.4em, 7.6vw, 1.75em); }
+  .simon { font-size: clamp(15px, 5.1vw, 20px); }
 }
