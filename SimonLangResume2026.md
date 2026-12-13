@@ -28,9 +28,13 @@ Technologies: TypeScript, React, D3, Java, Elasticsearch, REST, Amazon Bedrock, 
 
 Full Stack Engineer (2022 – 2024)
 
-At iCare (formerly OCULO), I had primary responsibility for frontend architecture and helped take an AI screening application for diabetic retinopathy from concept to launch in the EU. I worked on the software that connected the application to iCare’s imaging devices so clinicians could review retinal images alongside screening results. Working in a regulated clinical environment meant making architectural and implementation decisions that protected identifiable patient data without compromising the usability of the software for clinicians.
+At iCare (formerly OCULO), I had primary responsibility for frontend architecture and regularly paired with other senior engineers to develop their frontend skills. I helped take an AI screening app for diabetic retinopathy from concept to launch in the EU.
 
-I built the internationalisation tooling the team relied on to manage translations and launch the screening app in multiple EU countries. On a separate clinical data management product, I played a key engineering role in securing FDA clearance.
+I worked on the software connecting iCare’s imaging devices to the app so clinicians could review retinal images alongside screening results while protecting identifiable patient data.
+
+For the rollout across multiple EU countries, I built a localisation system combining machine translation, human review by multilingual staff and command-line tools for developers.
+
+I owned the testing architecture and wrote much of the technical documentation for a separate clinical data management product that received FDA clearance. Automated acceptance tests covered every user journey in the spec, with versioned screenshots at each step.
 
 Technologies: TypeScript, React, Kotlin, Spring, Ruby on Rails, AWS
 
