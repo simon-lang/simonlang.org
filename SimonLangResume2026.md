@@ -6,9 +6,10 @@
 <me@simonlang.org>  
 [www.simonlang.org](https://www.simonlang.org/)
 
-I'm a full-stack software engineer living in Brisbane. I have a Software Engineering degree, but more importantly, *20 years of industry experience.* I lead frontend engineering at The Lens and still spend a good deal of my time writing code.
+I'm a full-stack software engineer living in Brisbane. I have a Software Engineering degree, but more importantly, *20 years of industry experience.* I lead frontend engineering at The Lens and particularly enjoy making complicated software easy to use.
 
-I particularly enjoy making complicated software easy to use. I’ve built everything from a mobile poker client to tools that help clinicians review retinal images and researchers search patents.
+Over the years I’ve built software for e-commerce, online poker, education, medical AI, bioinformatics, scholarly publishing and patent search.\
+I still write code most days, usually in TypeScript.
 
 When I'm not programming, I'm most likely running around after my twin daughters or working in the garden.
 
